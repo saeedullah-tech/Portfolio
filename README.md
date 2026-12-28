@@ -494,7 +494,7 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="dashboards">
 <summary><span class="pt">Tableau HR Analytics Dashboard</span>
 <span class="res">237 of 1,470 employees left (16%), most of them in R&amp;D.</span>
-<span class="tools"><i>Tableau</i><i>Dashboard design</i></span><img class="shot" src="images/tableau.jpg" alt="Screenshot: Tableau HR Analytics Dashboard" loading="lazy"></summary>
+<span class="tools"><i>Tableau</i><i>Dashboard design</i></span><img class="shot" src="https://github.com/saeedullah-tech/Portfolio-Images/blob/78a56b15dfbb995811ea1fc49cb66b61cc400b48/TableauHR_Dashboard.png" alt="Screenshot: Tableau HR Analytics Dashboard" loading="lazy"></summary>
 <div class="pbody"><ul class="pts">
 <li>Built a one-page HR dashboard with KPI cards for employee count, attrition count, attrition rate, active employees, and average age, plus an education filter.</li>
 <li>Broke attrition down by department (R&amp;D 133, Sales 92, HR 12), education field, and gender (150 male, 87 female).</li>
