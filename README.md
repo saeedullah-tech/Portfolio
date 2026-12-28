@@ -464,7 +464,7 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="dashboards">
 <summary><span class="pt">European Real Estate Pricing Dashboard</span>
 <span class="res">5,000+ listings across 10 cities, with a pricing risk model.</span>
-<span class="tools"><i>Power BI</i><i>DAX</i><i>Data modeling</i><i>Maps</i></span><img class="shot" src="images/estate.jpg" alt="Screenshot: European Real Estate Pricing Dashboard" loading="lazy"></summary>
+<span class="tools"><i>Power BI</i><i>DAX</i><i>Data modeling</i><i>Maps</i></span><img class="shot" src="https://github.com/saeedullah-tech/REAL-ESTATE-dashboard/blob/478561926d32a2a1eca5c53b12d2e515036d76b3/Power%20BI%20Desktop%2003_04_2026%2012_33_32.png" alt="Screenshot: European Real Estate Pricing Dashboard" loading="lazy"></summary>
 <div class="pbody"><ul class="pts">
 <li>Wrote DAX measures for price growth %, price per m², days on market, and an amenities score.</li>
 <li>Classified listings as Overpriced, Below District Average, or Normal to show pricing risk by owner and property type.</li>
@@ -586,7 +586,7 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="excel">
 <summary><span class="pt">Inventory Management System</span>
 <span class="res">A full stock tracker with automatic low-stock alerts, built in Excel with no add-ins.</span>
-<span class="tools"><i>Excel</i><i>Pivot tables</i><i>Pivot charts</i><i>Formulas</i></span><img class="shot" src="images/inventory.jpg" alt="Screenshot: Inventory Management System" loading="lazy"></summary>
+<span class="tools"><i>Excel</i><i>Pivot tables</i><i>Pivot charts</i><i>Formulas</i></span><img class="shot" src="https://github.com/saeedullah-tech/Inventory-Management-System-Excel-Template-/blob/6895be750e5b25a1b1a18100e462779f290e0b4f/Inevntory%20Managment.png" alt="Screenshot: Inventory Management System" loading="lazy"></summary>
 <div class="pbody"><ul class="pts">
 <li>Two entry sheets (purchases and sales) drive the inventory ledger, dashboard, charts, and pivots automatically.</li>
 <li>Flags items that fall below their sales rate in red and shows the vendor’s phone number for re-ordering.</li>
