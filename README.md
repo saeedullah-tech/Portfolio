@@ -454,7 +454,9 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="dashboards">
 <summary><span class="pt">Oil &amp; Gas Executive Dashboard</span>
 <span class="res">Three linked dashboards covering finance, production, safety, and emissions.</span>
-<span class="tools"><i>Power BI</i><i>DAX</i><i>Power Query</i><i>Excel</i></span><img class="shot" src="images/oil.jpg" alt="Screenshot: Oil &amp; Gas Executive Dashboard" loading="lazy"></summary>
+<span class="tools"><i>Power BI</i><i>DAX</i><i>Power Query</i><i>Excel</i></span><img class="shot" <img src="https://raw.githubusercontent.com/saeedullah-tech/REAL-ESTATE-dashboard/478561926d32a2a1eca5c53b12d2e515036d76b3/Power%20BI%20Desktop%2003_04_2026%2012_33_32.png" 
+     alt="Real Estate Power BI Dashboard" 
+     width="100%"> alt="Screenshot: Oil &amp; Gas Executive Dashboard" loading="lazy"></summary>
 <div class="pbody"><ul class="pts">
 <li>Modeled the data as a star schema with Operations, Maintenance, and Monthly KPI fact tables.</li>
 <li>Wrote DAX for revenue, maintenance cost, production, YoY and MoM trends, and target versus actual.</li>
@@ -494,7 +496,7 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="dashboards">
 <summary><span class="pt">Tableau HR Analytics Dashboard</span>
 <span class="res">237 of 1,470 employees left (16%), most of them in R&amp;D.</span>
-<span class="tools"><i>Tableau</i><i>Dashboard design</i></span><img class="shot" src="https://github.com/saeedullah-tech/Portfolio-Images/blob/78a56b15dfbb995811ea1fc49cb66b61cc400b48/TableauHR_Dashboard.png" alt="Screenshot: Tableau HR Analytics Dashboard" loading="lazy"></summary>
+<span class="tools"><i>Tableau</i><i>Dashboard design</i></span><img class="shot" ![Real Estate DAshboard](https://github.com/saeedullah-tech/Portfolio-Images/blob/78a56b15dfbb995811ea1fc49cb66b61cc400b48/TableauHR_Dashboard.png" alt="Screenshot: Tableau HR Analytics Dashboard) loading="lazy"></summary>
 <div class="pbody"><ul class="pts">
 <li>Built a one-page HR dashboard with KPI cards for employee count, attrition count, attrition rate, active employees, and average age, plus an education filter.</li>
 <li>Broke attrition down by department (R&amp;D 133, Sales 92, HR 12), education field, and gender (150 male, 87 female).</li>
