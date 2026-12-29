@@ -466,7 +466,9 @@ nav .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.links{width:100%;margin:0;overfl
 <details class="proj" data-cat="dashboards">
 <summary><span class="pt">European Real Estate Pricing Dashboard</span>
 <span class="res">5,000+ listings across 10 cities, with a pricing risk model.</span>
-<span class="tools"><i>Power BI</i><i>DAX</i><i>Data modeling</i><i>Maps</i></span><img class="shot" ![Real Estate Dashboard](https://raw.githubusercontent.com/saeedullah-tech/REAL-ESTATE-dashboard/478561926d32a2a1eca5c53b12d2e515036d76b3/Power%20BI%20Desktop%2003_04_2026%2012_33_32.png) alt="Screenshot: European Real Estate Pricing Dashboard" loading="lazy"></summary>
+<span class="tools"><i>Power BI</i><i>DAX</i><i>Data modeling</i><i>Maps</i></span><img src="https://raw.githubusercontent.com/saeedullah-tech/REAL-ESTATE-dashboard/478561926d32a2a1eca5c53b12d2e515036d76b3/Power%20BI%20Desktop%2003_04_2026%2012_33_32.png" 
+     alt="Real Estate Power BI Dashboard" 
+     width="100%"></summary>
 <div class="pbody"><ul class="pts">
 <li>Wrote DAX measures for price growth %, price per m², days on market, and an amenities score.</li>
 <li>Classified listings as Overpriced, Below District Average, or Normal to show pricing risk by owner and property type.</li>
